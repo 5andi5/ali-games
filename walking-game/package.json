@@ -1,0 +1,36 @@
+{
+  "name": "walking-game",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "game": {
+    "title": "Pastaigu spēle",
+    "description": "Vadi lēkājošu oranžu kubu pa procedurāli ģenerētu ainavu ar pakalniem, mierīgu ezeru un kokiem.",
+    "icon": "favicon.svg",
+    "colors": [
+      "#e8833a",
+      "#3f9b5f",
+      "#5fa8e0"
+    ],
+    "tags": [
+      "3D",
+      "Izpēte",
+      "Three.js"
+    ]
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "simplex-noise": "^4.0.3",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8"
+  }
+}

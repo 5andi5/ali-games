@@ -1,0 +1,26 @@
+{
+  "name": "game-template",
+  "private": true,
+  "type": "module",
+  "site": {
+    "title": "Spēļu darbnīca",
+    "tagline": "Nelielas pārlūka spēles, veidotas ar Three.js un publicētas tieši no šī repozitorija."
+  },
+  "workspaces": [
+    "hub",
+    "pet-care",
+    "walking-game"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=hub",
+    "build": "node scripts/build-site.mjs",
+    "preview": "vite preview --outDir dist --open",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "engines": {
+    "node": ">=20.19"
+  },
+  "devDependencies": {
+    "vite": "^8.3.8"
+  }
+}
