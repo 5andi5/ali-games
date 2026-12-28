@@ -7,6 +7,7 @@ Every push to `main` builds all games and publishes them to GitHub Pages, behind
 
 | Game | Folder | URL |
 | --- | --- | --- |
+| Izkrāso kaķi (Coloring Game): pick one of six cats and color it in 3D | [`coloring-game/`](coloring-game/) | `/coloring-game/` |
 | Kucēna kopšana (Pet Care): feed, wash, dry, brush and cuddle a puppy for points | [`pet-care/`](pet-care/) | `/pet-care/` |
 | Pastaigu spēle (Walking Game): run a cat around a procedural island and chase mice | [`walking-game/`](walking-game/) | `/walking-game/` |
 

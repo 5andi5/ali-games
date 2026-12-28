@@ -1,0 +1,35 @@
+{
+  "name": "coloring-game",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "game": {
+    "title": "Izkrāso kaķi",
+    "description": "Izvēlies kādu no sešiem kaķiem un izkrāso to no visām pusēm: aizpildi laukumus ar vienu pieskārienu vai zīmē ar otu tieši uz kaķa.",
+    "icon": "favicon.svg",
+    "colors": [
+      "#7c6cf0",
+      "#ff7a59",
+      "#ffd23f"
+    ],
+    "tags": [
+      "3D",
+      "Krāsošana",
+      "Kaķi"
+    ]
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8"
+  }
+}

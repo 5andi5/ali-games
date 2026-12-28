@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="lv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#b9c6ff" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>Izkrāso kaķi</title>
+  </head>
+  <body>
+    <canvas id="game" aria-label="Krāsojamais kaķis"></canvas>
+
+    <section id="studio" hidden>
+      <header class="top">
+        <button id="change" class="pill" type="button">← Cits kaķis</button>
+        <h2 id="cat-name"></h2>
+        <div class="group">
+          <button id="undo" class="pill" type="button">Atsaukt</button>
+          <button id="clear" class="pill" type="button">Sākt no jauna</button>
+        </div>
+      </header>
+      <button id="turn-left" class="turn left" type="button" aria-label="Pagriezt pa kreisi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5v5h5M5.500 10A8 8 0 1 1 5 15" /></svg></button>
+      <button id="turn-right" class="turn right" type="button" aria-label="Pagriezt pa labi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 5v5h-5M18.500 10A8 8 0 1 0 19 15" /></svg></button>
+      <footer id="tray">
+        <div class="tools">
+          <div class="group" role="group" aria-label="Rīki">
+            <button id="tool-fill" class="tool" type="button">Aizpildīt</button>
+            <button id="tool-brush" class="tool" type="button">Ota</button>
+          </div>
+          <div id="sizes" class="group" role="group" aria-label="Otas izmērs"></div>
+          <p id="hint"></p>
+        </div>
+        <div id="crayons" role="group" aria-label="Krāsas"></div>
+      </footer>
+    </section>
+
+    <main id="picker">
+      <a class="pill back" href="../">← Visas spēles</a>
+      <h1>Kuru kaķi krāsosim?</h1>
+      <div id="cards"></div>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

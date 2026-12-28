@@ -8,6 +8,7 @@
   },
   "workspaces": [
     "hub",
+    "coloring-game",
     "pet-care",
     "walking-game"
   ],
