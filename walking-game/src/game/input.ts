@@ -1,7 +1,7 @@
 /**
  * Unified keyboard / mouse / touch input.
  *
- * - Keyboard: WASD or arrows to move, Space to jump, Shift to sprint.
+ * - Keyboard: WASD or arrows to move, Space to jump, Shift to sprint, C to lie down.
  * - Mouse: drag (any button) to rotate the camera.
  * - Touch: left half of the screen is a virtual joystick, right half rotates the
  *   camera; a quick tap on the right half jumps.
@@ -13,6 +13,7 @@ export class Input {
 
   private readonly keys = new Set<string>();
   private jumpQueued = false;
+  private restQueued = false;
   private lookDX = 0;
   private lookDY = 0;
 
@@ -62,6 +63,18 @@ export class Input {
     return j;
   }
 
+  /** Asks the cat to lie down or get up; also used by the on-screen button. */
+  queueRest(): void {
+    this.restQueued = true;
+  }
+
+  /** Returns true once per lie down / get up press. */
+  consumeRest(): boolean {
+    const r = this.restQueued;
+    this.restQueued = false;
+    return r;
+  }
+
   /** Returns accumulated look delta in pixels since the last call. */
   consumeLook(): { dx: number; dy: number } {
     const d = { dx: this.lookDX, dy: this.lookDY };
@@ -74,6 +87,7 @@ export class Input {
       if (!e.repeat) this.jumpQueued = true;
       e.preventDefault();
     }
+    if (e.code === 'KeyC' && !e.repeat && !e.metaKey && !e.ctrlKey) this.queueRest();
     if (e.code.startsWith('Arrow')) e.preventDefault();
     this.keys.add(e.code);
   };

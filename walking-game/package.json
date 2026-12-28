@@ -5,7 +5,7 @@
   "type": "module",
   "game": {
     "title": "Pastaigu spēle",
-    "description": "Vadi lēkājošu oranžu kubu pa procedurāli ģenerētu ainavu ar pakalniem, mierīgu ezeru un kokiem.",
+    "description": "Vadi rudu kaķi pa salu ar ezeru, mežu un kalniem, izpēti alas mežā un kalnos ar mirdzošiem kristāliem un trenkā peles, kas bēg, tiklīdz tevi ierauga.",
     "icon": "favicon.svg",
     "colors": [
       "#e8833a",
@@ -15,6 +15,7 @@
     "tags": [
       "3D",
       "Izpēte",
+      "Dzīvnieki",
       "Three.js"
     ]
   },

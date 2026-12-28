@@ -43,3 +43,36 @@ body {
 #hud .back:hover {
   background: rgb(0 0 0 / 45%);
 }
+
+#rest {
+  position: fixed;
+  right: max(16px, env(safe-area-inset-right));
+  bottom: max(16px, env(safe-area-inset-bottom));
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 999px;
+  background: rgb(0 0 0 / 40%);
+  color: #fff;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+#rest:hover {
+  background: rgb(0 0 0 / 55%);
+}
+
+#purr {
+  position: fixed;
+  top: 0;
+  left: 0;
+  color: #fff;
+  font-size: 18px;
+  font-style: italic;
+  font-weight: 600;
+  white-space: nowrap;
+  text-shadow: 0 1px 4px rgb(0 0 0 / 70%);
+  pointer-events: none;
+}
